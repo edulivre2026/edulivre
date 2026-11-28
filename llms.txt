@@ -1,0 +1,18 @@
+# EduLivre
+
+> EduLivre est une boutique en ligne tunisienne pour les étudiants. Elle propose des livres de révision avec cours, séries et anciens examens classés par matière et niveau, avec livraison sur campus ou à domicile.
+
+## Page principale
+
+- [Accueil](https://edulivre.vercel.app/): présentation de la boutique et accès au catalogue, aux commandes et au contact.
+
+## Contenu
+
+- Livres de révision pour étudiants en Tunisie.
+- Cours, séries et anciens examens organisés par matière et niveau.
+- Commande et options de livraison au campus ou à domicile.
+
+## Indexation
+
+- Le sitemap des URL publiques est disponible à https://edulivre.vercel.app/sitemap.xml.
+- Les pages de compte, de connexion, d'inscription, de vérification et d'administration portent une directive noindex.

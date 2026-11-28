@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Les pages privees ne sont pas protegees par ce fichier. Leur balise noindex reste explorable.
+Sitemap: https://edulivre.vercel.app/sitemap.xml
